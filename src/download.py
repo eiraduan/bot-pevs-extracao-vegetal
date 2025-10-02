@@ -54,7 +54,7 @@ def main():
             df.columns = df.iloc[0]
             df = df.iloc[1:, :]
 
-            file_name = f"PPM_RO_PRODUCAO_AQUICULTURA_{year}.xlsx"
+            file_name = f"PEVS_RO_EXTRACAO_VEGETAL_{year}.xlsx"
             full_path = data_dir / file_name
             
             df.to_excel(full_path, index=False)
